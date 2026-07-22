@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 9 Lab · DOM, Events & Validation</title>
+  <link rel="stylesheet" href="lab9.css">
+</head>
+<body>
+
+  <!-- ===== TASK 01 : GRAB & CHANGE ===== -->
+  <div class="card">
+    <h2>01 · Grab & Change <small>querySelector</small></h2>
+    <h3 id="mainHeading">Original heading</h3>
+    <p id="mainParagraph">This paragraph will be styled via JS.</p>
+  </div>
+
+  <!-- ===== TASK 02 : CLICK COUNTER ===== -->
+  <div class="card">
+    <h2>02 · Click Counter <small>addEventListener</small></h2>
+    <div class="flex">
+      <span class="badge">Clicks: <span id="counterDisplay">0</span></span>
+      <button id="clickBtn">➕ Click me</button>
+    </div>
+  </div>
+
+  <!-- ===== TASK 03 : TOGGLE THEME ===== -->
+  <div class="card">
+    <h2>03 · Toggle Theme <small>classList.toggle</small></h2>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </div>
+
+  <!-- ===== TASK 04 + 05 : LIST + FILTER ===== -->
+  <div class="card">
+    <h2>04+05 · Course List &amp; Filter <small>map + filter</small></h2>
+    <div class="flex spaced">
+      <input type="text" id="courseFilter" class="filter-input" placeholder="🔍 Filter courses...">
+      <button id="appendCourseBtn">➕ Append "DevOps"</button>
+    </div>
+    <ul id="courseList"></ul>
+  </div>
+
+  <!-- ===== TASK 06 : VALIDATE FORM ===== -->
+  <div class="card">
+    <h2>06 · Validate Form <small>preventDefault</small></h2>
+    <form id="signupForm">
+      <div class="flex spaced">
+        <label for="nameInput">Name</label>
+        <input type="text" id="nameInput" placeholder="e.g. Jane Doe">
+        <label for="emailInput">Email</label>
+        <input type="text" id="emailInput" placeholder="jane@example.com">
+        <button type="submit" class="primary">✅ Sign up</button>
+      </div>
+      <div id="formFeedback"></div>
+    </form>
+  </div>
+
+  <script src="lab9.txt"></script>
+</body>
+</html>

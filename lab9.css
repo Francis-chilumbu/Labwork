@@ -1,0 +1,175 @@
+/* ----- global reset & base ----- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 2rem 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  transition: background 0.2s, color 0.2s;
+  line-height: 1.5;
+}
+
+/* ----- dark mode (task 03) ----- */
+body.dark {
+  background: #0b1120;
+  color: #e2e8f0;
+}
+body.dark .card {
+  background: #1e293b;
+  border-color: #334155;
+}
+body.dark input,
+body.dark button {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+body.dark .error {
+  color: #f87171;
+}
+body.dark .success {
+  color: #6ee7b7;
+}
+
+/* ----- layout cards ----- */
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 1.5rem 1.8rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  transition: background 0.2s, border-color 0.2s;
+}
+.card h2 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.card h2 small {
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: #64748b;
+  background: #f1f5f9;
+  padding: 0.1rem 0.7rem;
+  border-radius: 30px;
+}
+body.dark .card h2 small {
+  background: #2d3a4f;
+  color: #b9c7dc;
+}
+hr {
+  margin: 1.2rem 0 0.8rem;
+  border: 0;
+  border-top: 1px dashed #d1d9e6;
+}
+body.dark hr {
+  border-top-color: #334155;
+}
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.2rem;
+}
+.flex.spaced {
+  margin-bottom: 0.6rem;
+}
+button {
+  background: #eef2f6;
+  border: 1px solid #d1d9e6;
+  padding: 0.4rem 1rem;
+  border-radius: 40px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.15s;
+  font-size: 0.9rem;
+}
+button:hover {
+  background: #dce3ec;
+  border-color: #a0b3cc;
+}
+button.primary {
+  background: #dbeafe;
+}
+body.dark button {
+  background: #2d3a4f;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+body.dark button:hover {
+  background: #3b4a63;
+}
+input {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #d1d9e6;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  background: white;
+  transition: 0.15s;
+  min-width: 160px;
+}
+input:focus {
+  outline: 2px solid #94a3b8;
+  outline-offset: 2px;
+}
+#courseFilter {
+  flex: 1;
+  min-width: 140px;
+}
+ul {
+  list-style: none;
+  margin-top: 0.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+}
+ul li {
+  background: #f1f5f9;
+  padding: 0.2rem 1rem;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  border: 1px solid #e2e8f0;
+}
+body.dark ul li {
+  background: #253141;
+  border-color: #3b4a63;
+}
+.empty-message {
+  opacity: 0.6;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.error {
+  color: #b91c1c;
+  font-weight: 500;
+}
+.success {
+  color: #15803d;
+  font-weight: 500;
+}
+#formFeedback {
+  margin-top: 0.75rem;
+  min-height: 1.8rem;
+}
+.badge {
+  background: #dbeafe;
+  border-radius: 30px;
+  padding: 0.1rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+body.dark .badge {
+  background: #2d3a4f;
+}
